@@ -1,0 +1,43 @@
+/* =========================================================
+   universelle styles
+   ========================================================= */
+:root {
+  --ink: #222222;          /* black lighter */
+  --grey-text: #676666;
+  --red: #f13232;
+  --red-dark: #8c1d1d;
+  --blue-lighter: #c0cefb;
+  --green: #30c30b;
+  --green-lighter: #aae99b;
+  --yellow: #f4d10e;
+  --yellow-lighter: #f3e387;
+  --pink: #f6b7c5;         /* red lighter */
+  --cream: #fef6cf;
+  --cream-lighter: #fff9de;
+  --page-grey: #f9f9f9;
+}
+
+/* Shared light button with a plus icon (like "Buy now") */
+.btn-plus {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 16px;
+  border-radius: var(--radius, 16px);
+  background: var(--white-lighter, #f8f8f8);
+  color: var(--black, #000);
+  font-size: 20px;
+  white-space: nowrap;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-plus img {
+  width: 36px;
+  height: 36px;
+}
+
+.btn-plus:hover,
+.btn-plus:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
