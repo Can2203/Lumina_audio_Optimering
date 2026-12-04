@@ -1,0 +1,183 @@
+:root {
+  --white: #ffffff;
+  --white-lighter: #f8f8f8;
+  --blue: #3160f9;
+  --blue-hover: #1f4be0;
+  --black: #000000;
+
+  --radius: 16px;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--black);
+  font-family: var(--font);
+  font-weight: 400;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Side struktur ---------- */
+
+.front {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1510px; /* 1382 content + 2 × 64 padding */
+  margin: 0 auto;
+  padding: 80px 64px;
+}
+
+/* ---------- Header / nav ---------- */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.site-header_left {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+}
+
+.logo img {
+  width: 64.7px;
+  height: 64px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  height: 56px;
+  padding: 10px;
+  border-radius: var(--radius);
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.nav a {
+  transition: color 0.15s ease;
+}
+
+.nav a:hover,
+.nav a:focus-visible {
+  color: var(--blue);
+}
+
+.btn-order {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 54px;
+  height: 48px;
+  padding: 10px 5px;
+  border-radius: var(--radius);
+  background: var(--blue);
+  color: var(--white);
+  font-size: 16px;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.btn-order:hover,
+.btn-order:focus-visible {
+  background: var(--blue-hover);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1382 / 775;
+  min-height: 560px;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.hero_bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.hero_content {
+  position: absolute;
+  top: 92px;
+  left: 61px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  width: min(759px, calc(100% - 122px));
+}
+
+.hero_text {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  color: var(--white);
+}
+
+.hero_title {
+  margin: 0;
+  font-size: clamp(48px, 8.35vw, 126px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.hero_lead {
+  max-width: 447px;
+  margin: 0;
+  font-size: 16px;
+  line-height: normal;
+}
+
+.btn-buy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  background: var(--white-lighter);
+  color: var(--black);
+  font-size: 20px;
+  white-space: nowrap;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-buy img {
+  width: 36px;
+  height: 36px;
+}
+
+.btn-buy:hover,
+.btn-buy:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
