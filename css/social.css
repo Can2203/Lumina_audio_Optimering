@@ -1,0 +1,173 @@
+/* ---------- "Loved Everywhere It Goes" social proof ---------- */
+:root {
+  --blue-lighter: #c0cefb;
+  --review-text: #676666;
+  --review-name: #b7b4b4;
+  --review-more: #464646;
+  --review-divider: #d9d9d9; /* lines between the cards */
+}
+
+/* Full-width light-blue band */
+.social-proof {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+  padding: 160px 64px;
+  background: var(--blue-lighter);
+}
+
+/* Blue card */
+.social {
+  display: flex;
+  flex-direction: column;
+  gap: 29px;
+  width: 100%;
+  max-width: 1373px; /* 1245 content + 2 × 64 padding */
+  padding: 56px 64px;
+  border-radius: var(--radius, 16px);
+  background: var(--blue, #3160f9);
+  color: var(--white, #fff);
+}
+
+.social_rating {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.social_rating img {
+  width: 157px;
+  height: 45px;
+}
+
+.social_title {
+  max-width: 824px;
+  margin: 0;
+  padding: 10px;
+  font-size: clamp(44px, 6vw, 90px);
+  font-weight: 400;
+  line-height: normal;
+}
+
+/* The three reviews share one white rounded box */
+.social_reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-radius: var(--radius, 16px);
+  overflow: hidden;
+  background: var(--white, #fff);
+}
+
+.review {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 314px;
+  padding: 16px 18px 16px 19px;
+  border-right: 1px solid var(--review-divider);
+  color: var(--review-text);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.review:last-child {
+  border-right: 0;
+}
+
+.review_stars {
+  width: 157px;
+  height: 45px;
+}
+
+.review_text {
+  max-width: 301px; /* 281 text + 2 × 10 padding */
+  margin: 0 0 81px;
+  padding: 10px;
+  line-height: normal;
+  /* Collapsed: show max 5 lines */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+  overflow: hidden;
+}
+
+.review.is-open .review_text {
+  -webkit-line-clamp: unset;
+  line-clamp: unset;
+}
+
+.review_person {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto; /* keeps name + Read more at the bottom of every card */
+}
+
+.review_name {
+  padding: 10px;
+  color: var(--review-name);
+  white-space: nowrap;
+}
+
+.review_more {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--review-more);
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.review_more img {
+  width: 8px;
+  height: 4px;
+  transition: transform 0.2s ease;
+}
+
+.review_more:hover .review_more-label {
+  text-decoration: underline;
+}
+
+.review_more:focus-visible {
+  outline: 2px solid var(--blue, #3160f9);
+}
+
+.review.is-open .review_more img {
+  transform: rotate(180deg);
+}
+
+/* "See all reviews" button (same style as "Buy now") */
+.btn-reviews {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 16px;
+  border-radius: var(--radius, 16px);
+  background: var(--white-lighter, #f8f8f8);
+  color: var(--black, #000);
+  font-size: 20px;
+  white-space: nowrap;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-reviews img {
+  width: 36px;
+  height: 36px;
+}
+
+.btn-reviews:hover,
+.btn-reviews:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+

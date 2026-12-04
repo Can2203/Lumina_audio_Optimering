@@ -6,7 +6,8 @@
     <title>Document</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/feature.css" />
+    <link rel="stylesheet" href="css/feature.css">
+    <link rel="stylesheet" href="css/social.css">
 
 </head>
 <body>
@@ -50,7 +51,7 @@
 
                 <a href="#buy" class="btn-buy">
                     <span>Buy now</span>
-                    <img src="Logo_assets/Plus.svg" alt="" width="36" height="36" aria-hidden="true" />
+                    <img src="Logo_assets/Plus.svg" alt="" width="24" height="24" aria-hidden="true" />
                 </a>
             </article>
 
@@ -133,6 +134,75 @@
          </section>
 
     </main>
+
+    <section class="social-proof" aria-labelledby="social-title">
+  <div class="social">
+    <div class="social_head">
+      <div class="social_rating">
+        <img src="Logo_assets/Stars_White.svg" alt="5 out of 5 stars" width="157" height="45" />
+        <span class="social_score">5.0</span>
+        <span class="social_count">(39)</span>
+      </div>
+      <h2 class="social_title" id="social-title">Loved Everywhere It Goes</h2>
+    </div>
+
+    <div class="social_reviews">
+      <article class="review">
+        <img class="review_stars" src="Logo_assets/Stars_grey.svg" alt="5 out of 5 stars" width="157" height="45" />
+        <p class="review_text" id="review-1">
+          "I take this everywhere—from beach days to getting ready in my room. The battery
+          actually lasts all day, and it looks so much better than chunky speakers."
+        </p>
+        <div class="review_person">
+          <span class="review_name">Chloe M.</span>
+          <button class="review_more" type="button" aria-expanded="false" aria-controls="review-1">
+            <span class="review_more-label">Read more</span>
+            <img src="Logo_assets/chevron_down.svg" alt="" width="8" height="4" />
+          </button>
+        </div>
+      </article>
+
+      <article class="review">
+        <img class="review_stars" src="Logo_assets/Stars_grey.svg" alt="5 out of 5 stars" width="157" height="45" />
+        <p class="review_text" id="review-2">
+          "The audio is impressively clean for something this slim. We use Mix &amp; Match in
+          the app every weekend to blend our playlists—zero setup headaches, just instant music."
+        </p>
+        <div class="review_person">
+          <span class="review_name">Marie S.</span>
+          <button class="review_more" type="button" aria-expanded="false" aria-controls="review-2">
+            <span class="review_more-label">Read more</span>
+            <img src="Logo_assets/chevron_down.svg" alt="" width="8" height="4" />
+          </button>
+        </div>
+      </article>
+
+      <article class="review">
+        <img class="review_stars" src="Logo_assets/Stars_grey.svg" alt="5 out of 5 stars" width="157" height="45" />
+        <!-- In Figma this card repeats Marie's text. Swap in Oscar's real review here. -->
+        <p class="review_text" id="review-3">
+          "The audio is impressively clean for something this slim. We use Mix &amp; Match in
+          the app every weekend to blend our playlists—zero setup headaches, just instant music."
+        </p>
+        <div class="review_person">
+          <span class="review_name">Oscar P.</span>
+          <button class="review_more" type="button" aria-expanded="false" aria-controls="review-3">
+            <span class="review_more-label">Read more</span>
+            <img src="Logo_assets/chevron_down.svg" alt="" width="8" height="4" />
+          </button>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <a href="#reviews" class="btn-reviews">
+    <span>See all reviews</span>
+    <img src="Logo_assets/Plus.svg" alt="" width="24" height="24" aria-hidden="true" />
+  </a>
+</section>
+
+
     <script src="js/newlook.js" defer></script>
+    <script src="js/social.js" defer></script>
 </body>
 </html>
