@@ -4,7 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/feature.css" />
+
 </head>
 <body>
     <main class="front">
@@ -54,13 +57,16 @@
          </section>
 
          <section class="feature" aria-labelledby="feature-title">
-             <h2 class="feature__title" id="feature-title">New Look</h2>
+             <h2 class="feature_title" id="feature-title">New Look</h2>
              
-                <div class="feature__track" tabindex="0" aria-label="New Look features">
+                <div class="feature_track" tabindex="0" aria-label="New Look features">
                     <article class="feature_slide">
-                        <img class="feature__img" src="Fotos/greenONred.jpg"
+                      <button class="feature_media" type="button">
+
+                         <img class="feature_img" src="Fotos/greenONred.jpg"
 
                             alt="Green LUMINA ONE speaker with fabric mesh on a red background"/>
+                      </button>
 
                         <p class="feature_text">
                             Wrapped in custom acoustic mesh that lets warm, balanced sound breathe freely while
@@ -69,9 +75,12 @@
                     </article>
 
                     <article class="feature_slide">
-                        <img class="feature__img" src="Fotos/fourSideBySide.jpg"
+                      <button class="feature_media" type="button">
+
+                            <img class="feature_img" src="Fotos/fourSideBySide.jpg"
 
                             alt="LUMINA ONE in four finishes: cream, black, green and pink"/>
+                      </button>
 
                         <p class="feature_text">
                             Four curated finishes, one ultra-slim silhouette. Choose a shade that blends into your
@@ -80,9 +89,12 @@
                     </article>
 
                     <article class="feature_slide">
-                        <img class="feature__img" src="Fotos/SideBySideBlack.jpg"
+                      <button class="feature_media" type="button">
+
+                            <img class="feature_img" src="Fotos/SideBySideBlack.jpg"
 
                             alt="LUMINA ONE in four finishes: cream, black, green and pink"/>
+                      </button>
 
                         <p class="feature_text">
                             Soft woven fabric up front, smooth matte shell underneath. Built-in grip strips keep
@@ -91,9 +103,12 @@
                     </article>
 
                     <article class="feature_slide">
-                        <img class="feature__img" src="Fotos/purpleONyellow.jpg"
+                      <button class="feature_media" type="button">
+
+                            <img class="feature_img" src="Fotos/purpleONyellow.jpg"
 
                             alt="LUMINA ONE in four finishes: cream, black, green and pink"/>
+                      </button>
 
                         <p class="feature_text">
                             Precision-milled aluminum meets a ribbed dial built to be turned. Adjust the volume by
@@ -103,20 +118,21 @@
         
                 </div>
 
-                <div class="feature__controls">
+                <div class="feature_controls">
 
-                    <button class="feature__btn" type="button" data-dir="prev" aria-label="Previous slide">
+                    <button class="feature_btn" type="button" data-dir="prev" aria-label="Previous slide">
                         <img src="Logo_assets/Carusel_btn_left.svg" alt="" width="40" height="40" />
                     </button>
 
-                    <button class="feature__btn" type="button" data-dir="next" aria-label="Next slide">
+                    <button class="feature_btn" type="button" data-dir="next" aria-label="Next slide">
                         <img src="Logo_assets/Carusel_btn_right.svg" alt="" width="40" height="40" />
                     </button>
 
                 </div>
 
+         </section>
 
     </main>
-    <script src="newlook.js" defer></script>
+    <script src="js/newlook.js" defer></script>
 </body>
 </html>

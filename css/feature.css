@@ -1,0 +1,146 @@
+/* ---------- "New Look" feature carousel ---------- */
+:root {
+  --grey-text: #676666;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding-top: 32px;
+}
+
+.feature_title {
+  margin: 0;
+  padding: 10px 0;
+  font-size: clamp(40px, 4.25vw, 64px);
+  font-weight: 600;
+  line-height: normal;
+  color: var(--black, #000);
+}
+
+/* Horizontal scrolling row. It runs past the right edge of the page
+   padding (like in Figma), so the next slide peeks in. */
+.feature_track {
+  display: flex;
+  gap: 10px;
+  margin-right: -64px;
+  padding: 10px 64px 10px 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Firefox */
+}
+
+.feature_track::-webkit-scrollbar {
+  display: none; /* Chrome, Edge, Safari */
+}
+
+.feature_track:focus-visible {
+  outline: 2px solid var(--blue, #3160f9);
+  outline-offset: 4px;
+  border-radius: var(--radius, 16px);
+}
+
+.feature_slide {
+  flex: 0 0 min(1056px, 85%);
+  display: flex;
+  flex-direction: column;
+  gap: 53px;
+  scroll-snap-align: start;
+}
+
+/* Photo is a button: click to move the carousel */
+.feature_media {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius, 16px);
+  background: none;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.feature_media:focus-visible {
+  outline: 2px solid var(--blue, #3160f9);
+  outline-offset: 3px;
+}
+
+.feature_img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1056 / 540;
+  object-fit: cover;
+  border-radius: var(--radius, 16px);
+  transition: transform 0.4s ease;
+}
+
+.feature_media:hover .feature_img {
+  transform: scale(1.02);
+}
+
+.feature_text {
+  max-width: 470px;
+  margin: 0;
+  padding: 10px 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+  color: var(--grey-text);
+}
+
+/* Prev / next buttons: same width as a slide and pushed to the right,
+   so they line up with the first photo's right edge (as in Figma). */
+.feature_controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  width: min(1056px, 85%); /* must match .feature_slide's width */
+  padding: 10px;
+}
+
+.feature_btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.feature_btn img {
+  width: 40px;
+  height: 40px;
+}
+
+.feature_btn:hover:not(:disabled) {
+  transform: scale(1.08);
+}
+
+.feature_btn:focus-visible {
+  outline: 2px solid var(--blue, #3160f9);
+  outline-offset: 3px;
+}
+
+.feature_btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .feature_track {
+    margin-right: -20px; /* matches the 20px page padding on small screens */
+    padding-right: 20px;
+  }
+
+  .feature_slide {
+    gap: 24px;
+  }
+}
