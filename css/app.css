@@ -1,0 +1,67 @@
+/* ---------------------------------------------------------
+   SHAPE YOUR SOUND 
+   --------------------------------------------------------- */
+.app {
+  container-type: inline-size;
+}
+
+.app_stage {
+  --u: min(calc(100cqw / 1512), 1px);
+  position: relative;
+  max-width: 1512px;
+  margin: 0 auto;
+}
+
+.app {
+  background: var(--yellow-lighter);
+  overflow: hidden;
+}
+
+.app_stage {
+  aspect-ratio: 1512 / 1174;
+}
+
+.app_title {
+  position: absolute;
+  left: 9.06%;
+  top: 9.88%;
+  width: calc(451 * var(--u));
+  margin: 0;
+  color: var(--ink);
+  font-size: calc(78 * var(--u));
+  font-weight: 400;
+  line-height: normal;
+}
+
+.app_img {
+  position: absolute;
+  left: 28.44%;
+  top: 12.18%;
+  width: calc(652 * var(--u));
+  height: calc(717 * var(--u));
+  max-width: none;
+  object-fit: cover;
+  object-position: 51.7% center;
+}
+
+.app_text {
+  position: absolute;
+  left: 62.1%;
+  top: 59.45%;
+  width: calc(512 * var(--u));
+  margin: 0;
+  color: var(--ink);
+  font-size: calc(24 * var(--u));
+}
+
+.app_btn {
+  position: absolute;
+  left: 50%;
+  top: 81.18%;
+  transform: translateX(-50%);
+}
+
+.app_btn:hover,
+.app_btn:focus-visible {
+  transform: translate(-50%, -1px);
+}
