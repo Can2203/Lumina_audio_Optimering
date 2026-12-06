@@ -2,7 +2,7 @@
    CARRY YOUR SOUND IN COLOR
    --------------------------------------------------------- */
 .colors {
-  padding: 33px 0 240px;
+  padding: 33px 0 160px;
   background: var(--pink);
   overflow: hidden;
 }
@@ -42,9 +42,9 @@
 .colors_content {
   display: grid;
   grid-template-columns: minmax(0, 398px) minmax(0, 512px);
-  gap: 98px;
+  gap: 80px;
   max-width: 1512px;
-  margin: 168px auto 0;
+  margin: 80px auto 0;
   padding: 0 64px 0 13.16%;
 }
 
