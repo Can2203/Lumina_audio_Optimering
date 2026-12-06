@@ -1,0 +1,106 @@
+/* ---------------------------------------------------------
+   CARRY YOUR SOUND IN COLOR
+   --------------------------------------------------------- */
+.colors {
+  padding: 33px 0 240px;
+  background: var(--pink);
+  overflow: hidden;
+}
+
+
+.colors {
+  --tote-width: 280px;      
+  --tote-space: -16px;     
+  --tote-fade: 0.35s;       
+}
+
+.colors_totes {
+  display: flex;
+  margin-left: -67px;
+}
+
+.colors_tote + .colors_tote {
+  margin-left: var(--tote-space);
+}
+
+.colors_tote {
+  flex: 0 0 var(--tote-width);
+  width: var(--tote-width);
+  aspect-ratio: 204 / 348;
+  height: auto;
+  object-fit: cover;
+  transition:
+    opacity var(--tote-fade) ease-in-out,
+    transform var(--tote-fade) cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.colors_tote.is-changing {
+  opacity: 0;
+  transform: translateY(12px) scale(0.97);
+}
+
+.colors_content {
+  display: grid;
+  grid-template-columns: minmax(0, 398px) minmax(0, 512px);
+  gap: 98px;
+  max-width: 1512px;
+  margin: 168px auto 0;
+  padding: 0 64px 0 13.16%;
+}
+
+.colors_title {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(44px, 5.16vw, 78px);
+  font-weight: 400;
+  line-height: normal;
+}
+
+.colors_info {
+  padding-top: 12px;
+}
+
+.colors_text {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(18px, 1.6vw, 24px);
+}
+
+.colors_swatches {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+  padding: 3.6px;
+}
+
+.swatch {
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.swatch-black  { background: var(--black, #000); }
+.swatch-red    { background: var(--red); }
+.swatch-blue   { background: var(--blue, #3160f9); }
+.swatch-green  { background: var(--green); }
+.swatch-yellow { background: var(--yellow); }
+
+.swatch:hover {
+  transform: scale(1.08);
+}
+
+.swatch:focus-visible {
+  outline: 2px solid var(--black, #000);
+  outline-offset: 3px;
+}
+
+/* Selected colour */
+.swatch[aria-pressed="true"] {
+  box-shadow: 0 0 0 3px var(--pink), 0 0 0 5px var(--ink);
+}
+
+
