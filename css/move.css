@@ -1,0 +1,75 @@
+/* ---------------------------------------------------------
+   DESIGNED FOR THE MOVE / BRING THE VIBE
+   --------------------------------------------------------- */
+.move {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+  padding: 80px 64px 176px;
+  background: var(--page-grey);
+}
+
+.move_row {
+  display: grid;
+  grid-template-columns: 561fr 503fr;
+  align-items: center;
+  gap: 73px;
+  width: 100%;
+  max-width: 1208px;
+}
+
+.move_row-reverse {
+  grid-template-columns: 503fr 561fr;
+  max-width: 1173px;
+}
+
+.move_media {
+  position: relative;
+}
+
+.move_img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 561 / 419;
+  object-fit: cover;
+  border-radius: var(--radius, 16px);
+}
+
+/* Coloured dots peeking out behind the photos */
+.move_dots {
+  position: absolute;
+  z-index: 0;
+  width: 70.94%;
+  max-width: none;
+  pointer-events: none;
+}
+
+.move_dots-top    { left: 12.48%; top: -8.35%; }
+.move_dots-bottom { left: 14.53%; bottom: -9.3%; }
+.move_copy {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.move_title {
+  max-width: 457px;
+  margin: 0;
+  padding: 10px 0;
+  color: var(--black, #000);
+  font-size: clamp(40px, 4.25vw, 64px);
+  font-weight: 600;
+  line-height: normal;
+}
+
+.move_text {
+  max-width: 281px;
+  margin: 0;
+  padding: 10px 0;
+  color: var(--grey-text);
+  font-size: 16px;
+  font-weight: 600;
+}
+
