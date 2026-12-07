@@ -179,9 +179,3 @@
   }
 }
 
-/* Respect "reduce motion" in the operating system */
-@media (prefers-reduced-motion: reduce) {
-  .highlights_ring {
-    animation: none !important;
-  }
-}
