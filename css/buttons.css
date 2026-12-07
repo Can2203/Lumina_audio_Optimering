@@ -1,0 +1,83 @@
+/* =========================================================
+   Button hover animations 
+   ========================================================= */
+
+/* ---------- Plus icon: rotates 90°  ---------- */
+.btn-icon {
+  position: relative;
+  display: inline-block;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-icon img {
+  position: absolute;
+  inset: 0;
+  width: 36px;
+  height: 36px;
+  transition: opacity 0.25s ease;
+}
+
+.btn-icon_hover {
+  opacity: 0;
+}
+
+:is(.btn-buy, .btn-reviews, .btn-plus):is(:hover, :focus-visible) .btn-icon {
+  transform: rotate(90deg);
+}
+
+:is(.btn-buy, .btn-reviews, .btn-plus):is(:hover, :focus-visible) .btn-icon_hover {
+  opacity: 1;
+}
+
+:is(.btn-buy, .btn-reviews, .btn-plus):is(:hover, :focus-visible) .btn-icon_default {
+  opacity: 0;
+}
+
+/* ---------- colour fade ---------- */
+.btn-buy,
+.btn-reviews,
+.btn-plus,
+.btn-order,
+.show_connect {
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-buy:is(:hover, :focus-visible),
+.btn-reviews:is(:hover, :focus-visible),
+.btn-plus:is(:hover, :focus-visible) {
+  transform: none;
+  box-shadow: none;
+}
+
+.app_btn:is(:hover, :focus-visible) {
+  transform: translateX(-50%);
+}
+
+/* ---------- Green: "Get the App", "Share here" ---------- */
+.btn-plus:is(:hover, :focus-visible) {
+  background: #aae99b; /* green lighter */
+  color: var(--black, #000);
+}
+
+/* ---------- Blue: "Buy now", "See all reviews" ---------- */
+.btn-buy:is(:hover, :focus-visible),
+.btn-reviews:is(:hover, :focus-visible) {
+  background: var(--blue, #3160f9);
+  color: var(--white, #fff);
+}
+
+/* ---------- "Order" (top right): light blue ---------- */
+.btn-order:is(:hover, :focus-visible) {
+  background: #c0cefb; /* blue lighter */
+  color: #222222;
+}
+
+/* ---------- "Connect" on the photo card: blue ---------- */
+.show_connect:is(:hover, :focus-visible) {
+  background: var(--blue, #3160f9);
+  color: var(--white, #fff);
+}
+
