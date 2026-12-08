@@ -62,51 +62,19 @@
 .highlights_tag-5 { left: 65.08%; top: 46.30%; }
 .highlights_tag-6 { left: 64.35%; top: 67.04%; }
 
-/* Speaker + sound rings */
+/* Speaker */
 .highlights_speaker {
   position: absolute;
   left: 37.5%;
   top: 25.32%;
   width: calc(378.66 * var(--u));
   height: calc(552.04 * var(--u));
-  cursor: pointer;
-  outline: none;
 }
 
 .highlights_img {
-  position: relative;
-  z-index: 1;
   width: 100%;
   height: 100%;
   object-fit: contain;
-}
-
-.highlights_ring {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: calc(319.18 * var(--u));
-  height: calc(319.18 * var(--u));
-  max-width: none;
-  transform: translate(-50%, -50%) scale(1);
-  opacity: 0;
-  pointer-events: none;
-}
-
-/* Idle → pulsing: hover with a mouse, focus with the keyboard,
-   or tap on touch screens (sections.js adds .is-pulsing) */
-.highlights_speaker:hover .highlights_ring,
-.highlights_speaker:focus-visible .highlights_ring,
-.highlights_speaker.is-pulsing .highlights_ring {
-  animation: sound-ring 2s ease-out infinite;
-}
-
-.highlights_speaker .highlights_ring:nth-of-type(2) { animation-delay: 0.66s; }
-.highlights_speaker .highlights_ring:nth-of-type(3) { animation-delay: 1.33s; }
-
-@keyframes sound-ring {
-  0%   { transform: translate(-50%, -50%) scale(1);   opacity: 0.9; }
-  100% { transform: translate(-50%, -50%) scale(2.6); opacity: 0; }
 }
 
 .highlights_text {
@@ -119,63 +87,5 @@
   color: var(--ink);
   font-size: calc(24 * var(--u));
   text-align: center;
-}
-
-/* ---------- Phones: stack instead of scaling down ---------- */
-@media (max-width: 800px) {
-  .highlights_stage {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 24px;
-    aspect-ratio: auto;
-    padding: 48px 20px;
-  }
-
-  .highlights_stage > * {
-    position: static;
-    transform: none;
-  }
-
-  .highlights_title {
-    width: auto;
-    font-size: 40px;
-  }
-
-  .highlights_tags {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-    order: 2;
-  }
-
-  .highlights_tags .tag {
-    position: static;
-    padding: 8px 10px;
-    border-radius: 12px;
-    font-size: 18px;
-  }
-
-  .highlights_speaker {
-    position: relative;
-    left: auto;
-    top: auto;
-    width: 240px;
-    height: 350px;
-    order: 1;
-  }
-
-  .highlights_ring {
-    width: 200px;
-    height: 200px;
-  }
-
-  .highlights_text {
-    order: 3;
-    width: auto;
-    max-width: 512px;
-    font-size: 18px;
-  }
 }
 
