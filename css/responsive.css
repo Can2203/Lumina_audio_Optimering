@@ -1,0 +1,376 @@
+/* =========================================================
+   RESPONSIVE: tablet and phone
+   ========================================================= */
+
+/* ---------- Tablet and phone (up to 900px) ---------- */
+@media (max-width: 900px) {
+  /* Safety net: nothing may make the page scroll sideways */
+  body {
+    overflow-x: clip;
+  }
+
+  /* Page frame */
+  .front {
+    gap: 20px;
+    padding: 24px 20px 48px;
+  }
+
+  /* Header: logo + Order on the first line, the menu on its own line under it */
+  .site-header {
+    flex-wrap: wrap;
+    row-gap: 12px;
+  }
+
+  .site-header_left {
+    display: contents; /* lets logo and menu be placed separately */
+  }
+
+  .logo img {
+    width: 48px;
+    height: 47px;
+  }
+
+  .btn-order {
+    order: 2;
+    height: 40px;
+    margin-left: auto;
+    padding: 8px 12px;
+  }
+
+  .nav {
+    order: 3;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+    gap: 16px;
+    padding: 0;
+    font-size: 15px;
+    overflow-x: auto;
+  }
+
+  /* Hero: text sits at the bottom of the photo */
+  .hero {
+    aspect-ratio: auto;
+    min-height: 560px;
+  }
+
+  .hero::after {
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.2) 55%, transparent 80%);
+  }
+
+  .hero_content {
+    top: auto;
+    bottom: 24px;
+    left: 20px;
+    width: calc(100% - 40px);
+    gap: 20px;
+  }
+
+  .hero_text {
+    gap: 16px;
+  }
+
+  .hero_title {
+    font-size: clamp(40px, 11vw, 72px);
+  }
+
+  .hero_lead {
+    font-size: 15px;
+  }
+
+  /* Social proof: reviews stacked */
+  .social-proof {
+    gap: 40px;
+    padding: 64px 20px;
+  }
+
+  .social {
+    gap: 20px;
+    padding: 32px 20px;
+  }
+
+  .social_title {
+    padding: 0;
+    font-size: clamp(36px, 9vw, 56px);
+  }
+
+  .social_reviews {
+    grid-template-columns: 1fr;
+  }
+
+  .review {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--review-divider);
+  }
+
+  .review:last-child {
+    border-bottom: 0;
+  }
+
+  .review_text {
+    max-width: none;
+    margin-bottom: 16px;
+  }
+
+  /* Designed for the move: photo above text */
+  .move {
+    gap: 48px;
+    padding: 56px 20px 96px;
+  }
+
+  .move_row,
+  .move_row-reverse {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .move_row-reverse .move_media {
+    order: -1;
+    margin-bottom: 28px; /* room for the dots under the photo */
+  }
+
+  .move_title,
+  .move_text {
+    max-width: none;
+  }
+
+  /* Carry your sound in color */
+  .colors {
+    --tote-width: 170px;
+    padding-bottom: 80px;
+  }
+
+  .colors_totes {
+    margin-left: -20px;
+  }
+
+  .colors_content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 40px;
+    padding: 0 20px;
+  }
+
+  .colors_info {
+    padding-top: 0;
+  }
+
+  .colors_swatches {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .swatch {
+    width: 48px;
+    height: 48px;
+  }
+
+  /* Technical specs */
+  .specs {
+    gap: 40px;
+    padding: 56px 20px;
+  }
+
+  .specs_list {
+    gap: 16px;
+  }
+
+  .spec_head {
+    padding: 8px 12px;
+    font-size: 24px;
+  }
+
+  .spec_icon {
+    flex-basis: 32px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .spec_body {
+    gap: 16px;
+    padding: 24px 16px;
+    font-size: 16px;
+  }
+
+  .spec_table {
+    gap: 16px;
+  }
+
+  .spec_table div {
+    grid-template-columns: 1fr auto;
+  }
+
+  /* Footer */
+  .site-footer_inner {
+    min-height: 0;
+    gap: 32px;
+    padding: 56px 20px;
+  }
+
+  .site-footer_nav {
+    gap: 16px;
+    padding: 0;
+  }
+
+  .site-footer_dots {
+    top: 56px;
+    right: 20px;
+    width: 180px;
+    height: auto;
+  }
+}
+
+/* ---------- Highlights, App and Show us: stack instead of scaling down (up to 800px) ---------- */
+@media (max-width: 800px) {
+  .highlights_stage,
+  .app_stage,
+  .show_stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    aspect-ratio: auto;
+    padding: 56px 20px;
+  }
+
+  .highlights_stage > *,
+  .app_stage > *,
+  .show_stage > * {
+    position: static;
+    transform: none;
+  }
+
+  /* Highlights: speaker, then the features as tags, then the text */
+  .highlights_title {
+    font-size: 32px;
+  }
+
+  .highlights_speaker {
+    order: 1;
+    width: 200px;
+    height: auto;
+  }
+
+  .highlights_img {
+    height: auto;
+  }
+
+  .highlights_tags {
+    order: 2;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .highlights_tags .tag {
+    position: static;
+    padding: 6px 10px;
+    border-radius: 12px;
+    font-size: 15px;
+  }
+
+  .highlights_text {
+    order: 3;
+    width: auto;
+    max-width: 420px;
+    font-size: 16px;
+  }
+
+  /* Shape your sound (app) */
+  .app_title {
+    align-self: flex-start;
+    width: auto;
+    font-size: 36px;
+  }
+
+  .app_img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .app_text {
+    width: auto;
+    max-width: 480px;
+    font-size: 16px;
+  }
+
+  .app_btn,
+  .app_btn:is(:hover, :focus-visible) {
+    transform: none;
+  }
+
+  /* Show us your Lumina: smaller fan of cards */
+  .show_title {
+    width: auto;
+    font-size: 36px;
+  }
+
+  .show_cards {
+    --u: 0.3px; /* how far the red cards fan out */
+    position: relative;
+    left: auto;
+    top: auto;
+    align-self: flex-start;
+    width: min(220px, 55vw);
+    height: auto;
+    aspect-ratio: 373 / 618;
+  }
+
+  .show_card,
+  .show_main {
+    border-radius: 12px;
+  }
+
+  .show_bar {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+  }
+
+  .show_user {
+    font-size: 13px;
+  }
+
+  .show_connect {
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+
+  .show_copy {
+    align-self: flex-start;
+    width: auto;
+    gap: 20px;
+    margin-top: 150px; /* room for the fanned cards */
+  }
+
+  .show_text {
+    font-size: 16px;
+  }
+}
+
+/* ---------- Phones (up to 600px) ---------- */
+@media (max-width: 600px) {
+  .nav {
+    justify-content: flex-start;
+  }
+
+  .colors {
+    --tote-width: 140px;
+  }
+
+  .site-footer_dots {
+    display: none;
+  }
+}
+
+/* ---------- Touch screens (no hover) ---------- */
+@media (hover: none) {
+  .show_user {
+    opacity: 1;
+  }
+}
